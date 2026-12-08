@@ -22,7 +22,7 @@ const values = [
 
 export default function Values() {
   return (
-    <section className="py-20 bg-purple-50">
+    <section className="py-24 bg-[#faf6fc]">
       <motion.div
         className="max-w-6xl mx-auto px-6 text-center"
         initial={{ opacity: 0 }}
@@ -36,18 +36,20 @@ export default function Values() {
           can live with dignity, independence, and opportunity.
         </p>
 
-        <div className="mt-12 grid md:grid-cols-3 gap-8">
+        <div className="colorful-card-grid mt-12 grid md:grid-cols-3 gap-8">
           {values.map((item, i) => (
             <motion.div
               key={i}
-              className="bg-white rounded-2xl p-8 shadow hover:shadow-xl transition"
-              whileHover={{ scale: 1.05 }}
+              className="polished-card p-8"
+              whileHover={{ y: -5 }}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.2, duration: 0.7 }}
               viewport={{ once: true }}
             >
-              {item.icon}
+              <div className="color-card-icon mx-auto grid h-16 w-16 place-items-center rounded-2xl">
+                {item.icon}
+              </div>
               <h3 className="mt-4 text-2xl font-bold text-purple-900">{item.title}</h3>
               <p className="text-gray-600 mt-2 text-base">{item.text}</p>
             </motion.div>

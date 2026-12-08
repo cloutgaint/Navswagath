@@ -5,7 +5,7 @@ import Footer from "../Components/Footer/Footer";
 
 export default function Gallery() {
   return (
-    <div className="font-sans text-gray-800 overflow-x-hidden">
+    <div className="site-page font-sans overflow-x-hidden">
       <Navbar />
       <GalleryGrid />
       <Footer />

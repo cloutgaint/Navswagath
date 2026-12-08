@@ -5,14 +5,14 @@ import FooterLinks from "./FooterLinks";
 
 export default function Footer() {
   return (
-    <footer className="relative bg-white border-t">
-      
-      {/* Top accent bar */}
-      <div className="h-1 w-full bg-gradient-to-r from-[#a6dd41] via-[#27c596] to-[#19fc05]" />
+    <footer className="relative bg-[#fcfbfd] border-t border-purple-100">
 
-      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-4">
-          
+      {/* Top accent bar */}
+      <div className="h-1 w-full bg-gradient-to-r from-[#6A1B9A] via-[#20ad70] to-[#6A1B9A]" />
+
+      <div className="max-w-screen-xl mx-auto px-5 sm:px-8 lg:px-10 py-14">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
           {/* Col 1 */}
           <div>
             <Newsletter />
@@ -26,12 +26,12 @@ export default function Footer() {
 
       {/* ✅ Bottom Bar */}
     <div className="w-full border-t border-gray-200">
-  <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-sm text-gray-600">
-    
+  <div className="max-w-screen-xl mx-auto px-5 sm:px-8 lg:px-10 py-5 text-sm text-gray-600">
+
     <div className="flex flex-col md:flex-row items-center justify-between gap-3">
 
       {/* LEFT TEXT (INLINE) */}
-      <div className="flex flex-wrap items-center gap-2 text-left">
+      <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-center md:text-left">
         <span className="text-[#6A1B9A] font-bold">
           © {new Date().getFullYear()} Navswagath Ability Foundation.
         </span>
@@ -54,7 +54,7 @@ export default function Footer() {
       <div className="w-full md:w-auto flex justify-center md:justify-end">
         <a
           href="#top"
-          className="inline-flex items-center gap-1 bg-[#6A1B9A] border-2 border-green-400 rounded-full text-white px-4 py-2 text-sm font-bold hover:text-[#45ff45] transition-all"
+          className="outline-button !min-h-0 !rounded-full !px-4 !py-2 !bg-white text-sm"
         >
           ↑ Back to top
         </a>

@@ -14,7 +14,7 @@ export default function Home() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="font-sans text-gray-800 overflow-x-hidden">
+    <div className="site-page font-sans overflow-x-hidden">
       <Navbar open={open} setOpen={setOpen} />
       <Hero />
       <About />

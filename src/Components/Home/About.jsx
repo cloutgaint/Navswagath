@@ -3,13 +3,13 @@ import { Globe2, Shield, Users } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" className="py-20 bg-white text-gray-900">
-      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-12 lg:grid-cols-2 items-center">
+    <section id="about" className="py-24 bg-white text-gray-900">
+      <div className="max-w-screen-xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div className="grid gap-14 lg:grid-cols-2 items-center">
 
           {/* LEFT: copy + highlights */}
           <div>
-            <h2 className="text-5xl lg:text-6xl font-bold text-[#6A1B9A]">
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#541378]">
               About
             </h2>
             <div className="mt-3 h-1 w-24 rounded-full bg-gradient-to-r from-[#6A1B9A] to-[#8E24AA]" />
@@ -24,7 +24,7 @@ export default function About() {
             </p>
 
             {/* Highlights */}
-            <ul className="mt-8 grid gap-4 sm:grid-cols-3">
+            <ul className="colorful-card-grid mt-8 grid gap-4 sm:grid-cols-3">
               {[
                 {
                   icon: <Shield className="h-6 w-6" />,
@@ -44,10 +44,10 @@ export default function About() {
               ].map((item) => (
                 <li
                   key={item.title}
-                  className="flex items-center rounded-2xl border border-[#6A1B9A]/20 bg-white px-3 py-3"
+                  className="polished-card flex items-center !rounded-2xl px-3 py-3"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#6A1B9A]/10 text-[#6A1B9A]">
+                    <span className="color-card-icon inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#6A1B9A]/10 text-[#6A1B9A]">
                       {item.icon}
                     </span>
                     <div>
@@ -65,13 +65,13 @@ export default function About() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#programs"
-                className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-white bg-[#6A1B9A] hover:brightness-110 transition"
+                className="brand-button"
               >
                 Explore Programs
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl px-5 py-3 border border-[#6A1B9A]/40 text-[#6A1B9A] hover:bg-[#6A1B9A]/10 transition"
+                className="outline-button"
               >
                 Partner with Us
               </a>
@@ -80,7 +80,7 @@ export default function About() {
 
           {/* RIGHT: image card */}
           <div className="relative">
-            <div className="aspect-[4/3] rounded-3xl overflow-hidden border border-[#6A1B9A]/20 shadow-[0_12px_32px_rgba(106,27,154,0.12)]">
+            <div className="aspect-[4/3] rounded-3xl overflow-hidden border border-[#6A1B9A]/15 shadow-[0_24px_60px_rgba(65,16,95,0.16)]">
               <img
                 src="/bg-1.webp"
                 alt="NavSwagath community programs"
@@ -90,8 +90,8 @@ export default function About() {
             </div>
 
             {/* Caption card */}
-            <div className="absolute -bottom-6 left-6 right-6">
-              <div className="rounded-2xl  border-t-4 border-t-blue-600 bg-white/80 backdrop-blur px-4 py-3 shadow-md">
+            <div className="absolute -bottom-8 left-4 right-4 sm:left-6 sm:right-6">
+              <div className="rounded-2xl border border-white/70 border-t-4 border-t-[#20ad70] bg-white/90 backdrop-blur-xl px-5 py-4 shadow-md">
                 <p className="text-m text-gray-700 ">
                   <span className="font-semibold text-[#6a1b9a]">Impact:</span>{" "}
                   Inclusive education, habilitation, and healthcare pathways

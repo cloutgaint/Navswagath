@@ -3,7 +3,7 @@ import React from "react";
 export default function Newsletter() {
   return (
     <div>
-      <p className="text-lg font-extrabold text-[#4A148C]">
+      <p className="text-lg font-extrabold leading-snug text-[#4A148C]">
         NAVSWAGATH ABILITY FOUNDATION
       </p>
       <p className="mt-3 text-sm text-gray-600 leading-relaxed">

@@ -41,8 +41,8 @@ const objectives = [
 
 export default function Objectives() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+    <section className="py-24 bg-white">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 text-center">
 
         {/* Heading */}
         <motion.h2
@@ -61,7 +61,7 @@ export default function Objectives() {
         </p>
 
         {/* Grid */}
-        <div className="mt-12 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div className="colorful-card-grid mt-12 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {objectives.map((item, i) => (
             <motion.div
               key={i}
@@ -69,10 +69,10 @@ export default function Objectives() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.05, duration: 0.5 }}
               viewport={{ once: true }}
-              whileHover={{ scale: 1.05 }}
-              className="bg-purple-50 border border-purple-100 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm hover:shadow-lg transition"
+              whileHover={{ y: -4 }}
+              className="polished-card bg-purple-50/60 p-6 flex flex-col items-center text-center"
             >
-              <div className="text-purple-700 w-10 h-10 mb-3">
+              <div className="color-card-icon grid h-14 w-14 place-items-center rounded-2xl mb-4">
                 {item.icon}
               </div>
               <p className="text-gray-800 font-medium text-sm">

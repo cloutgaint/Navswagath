@@ -22,7 +22,7 @@ const focusAreas = [
 export default function OurStory() {
   return (
     <section className="py-24 bg-white">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8">
 
         {/* Top: Who We Are */}
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -71,7 +71,7 @@ export default function OurStory() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="rounded-3xl overflow-hidden shadow-2xl"
+            className="rounded-3xl overflow-hidden border border-purple-100 shadow-xl"
           >
             <img
               src="/bg-3.webp"
@@ -87,7 +87,7 @@ export default function OurStory() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="mt-16 rounded-3xl border border-[#6A1B9A]/15 bg-purple-50 p-8 shadow-sm"
+          className="mt-16 rounded-3xl border border-[#6A1B9A]/15 bg-[#faf6fc] p-6 sm:p-8 shadow-sm"
         >
           <h3 className="text-xl font-bold text-[#4A148C] mb-6">Basic Details</h3>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">

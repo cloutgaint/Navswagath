@@ -10,7 +10,7 @@ import Objectives from "../Components/About/Objectives";
 
 export default function About() {
   return (
-    <div className="font-sans text-gray-800 overflow-x-hidden">
+    <div className="site-page font-sans overflow-x-hidden">
       <Navbar />
       <HeroBanner />
       <OurStory />
@@ -20,7 +20,7 @@ export default function About() {
 
       {/* CTA Banner */}
       <motion.section
-        className="py-16 bg-purple-900 text-white text-center"
+        className="py-20 px-5 bg-gradient-to-br from-[#42105f] via-[#6A1B9A] to-[#541378] text-white text-center"
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
@@ -37,7 +37,7 @@ export default function About() {
             <motion.button
               whileHover={{ scale: 1.08 }}
               whileTap={{ scale: 0.96 }}
-              className="bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition"
+              className="accent-button px-6"
             >
               Become a Volunteer
             </motion.button>

@@ -22,21 +22,21 @@ const programs = [
 
 export default function ProgramsList() {
   return (
-    <section className="py-20 bg-gray-50">
-      <div className="max-w-6xl mx-auto px-6">
+    <section className="py-24 bg-gray-50">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8">
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="colorful-card-grid grid md:grid-cols-3 gap-8">
           {programs.map((item, i) => (
             <motion.div
               key={i}
-              whileHover={{ scale: 1.05 }}
+              whileHover={{ y: -5 }}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.2 }}
               viewport={{ once: true }}
-              className="bg-white p-8 rounded-2xl shadow hover:shadow-xl transition"
+              className="polished-card p-8"
             >
-              <div className="text-purple-700 w-10 h-10 mb-4">
+              <div className="color-card-icon grid h-14 w-14 place-items-center rounded-2xl mb-5">
                 {item.icon}
               </div>
 

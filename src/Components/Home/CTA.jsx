@@ -21,7 +21,7 @@ export default function ProgramsCTA() {
   };
 
   return (
-    <section className="relative py-20 text-center text-white overflow-hidden">
+    <section className="relative py-24 px-5 text-center text-white overflow-hidden">
 
       {/* ✅ Background Image (light visible) */}
       <div className="absolute inset-0">
@@ -36,7 +36,7 @@ export default function ProgramsCTA() {
       <div className="absolute inset-0 bg-gradient-to-r from-purple-900 via-purple-800 to-purple-900 opacity-90"></div>
 
       {/* Content */}
-      <div className="relative z-10">
+      <div className="relative z-10 max-w-3xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold">
           Be Part of the Change
         </h2>
@@ -51,7 +51,7 @@ export default function ProgramsCTA() {
           <button
             type="button"
             onClick={handleOpenModal}
-            className="bg-green-500 px-8 py-3 rounded-xl font-semibold shadow-lg hover:bg-green-600 hover:scale-105 transition"
+            className="accent-button px-8"
           >
             Donate Now
           </button>
@@ -61,7 +61,7 @@ export default function ProgramsCTA() {
             href="https://forms.gle/YOUR_GOOGLE_FORM_LINK"
             target="_blank"
             rel="noopener noreferrer"
-            className="border border-white px-8 py-3 rounded-xl font-semibold hover:bg-white hover:text-purple-900 transition"
+            className="outline-button !border-white/70 !bg-transparent !text-white px-8 hover:!bg-white hover:!text-purple-900"
           >
             Volunteer
           </a>
@@ -71,10 +71,10 @@ export default function ProgramsCTA() {
 
       {/* ✅ DONATION MODAL (center fixed) */}
       {isModalOpen && (
-        <div className="fixed inset-0 z-[99999] grid place-items-center bg-black/60 backdrop-blur-sm">
-          <div className="bg-white rounded-2xl p-8 w-full max-w-sm shadow-2xl">
+        <div className="modal-backdrop fixed inset-0 z-[99999] grid place-items-center bg-[#160a1d]/70 backdrop-blur-sm p-4">
+          <div className="modal-panel bg-white rounded-3xl p-7 sm:p-8 w-full max-w-sm shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="home-donation-title">
             
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">
+            <h3 id="home-donation-title" className="text-2xl font-bold text-gray-900 mb-2">
               Donate
             </h3>
 
@@ -93,9 +93,10 @@ export default function ProgramsCTA() {
                 placeholder="0.00"
                 value={donateAmount}
                 onChange={(e) => setDonateAmount(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl 
-                focus:outline-none focus:ring-2 focus:ring-[#6A1B9A]/20 focus:border-[#6A1B9A] 
-                text-xl font-medium text-black placeholder-gray-400 caret-[#6A1B9A]"
+                min="1"
+                inputMode="decimal"
+                aria-label="Donation amount in rupees"
+                className="form-control pl-10 text-xl font-medium"
               />
             </div>
 
@@ -105,7 +106,7 @@ export default function ProgramsCTA() {
                   key={amt}
                   type="button"
                   onClick={() => setDonateAmount(amt)}
-                  className="px-4 py-2 bg-gray-100 text-gray-800 rounded-lg hover:bg-[#6A1B9A] hover:text-white transition"
+                  className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-2 font-semibold text-gray-800 hover:border-[#6A1B9A] hover:bg-purple-50 hover:text-[#6A1B9A] transition"
                 >
                   ₹{amt}
                 </button>
@@ -116,7 +117,7 @@ export default function ProgramsCTA() {
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
-                className="flex-1 py-3 text-gray-700 font-semibold hover:bg-gray-100 rounded-xl transition"
+                className="outline-button flex-1"
               >
                 Cancel
               </button>
@@ -124,7 +125,7 @@ export default function ProgramsCTA() {
               <button
                 type="button"
                 onClick={handleFinalPayment}
-                className="flex-1 py-3 bg-[#6A1B9A] text-white font-semibold rounded-xl shadow-lg hover:bg-[#4A148C] transition"
+                className="brand-button flex-1"
               >
                 Continue
               </button>

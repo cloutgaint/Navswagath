@@ -19,7 +19,7 @@ export default function FooterLinks() {
       alert("Please enter a valid amount to continue.");
       return;
     }
-    
+
     // Close the modal and trigger Razorpay logic
     setIsModalOpen(false);
     displayRazorpay(donateAmount);
@@ -30,7 +30,7 @@ export default function FooterLinks() {
     <>
       {/* Programs */}
       <div>
-        <h4 className="font-semibold text-base text-gray-900">Programs</h4>
+        <h4 className="font-bold text-base text-gray-900">Programs</h4>
         <ul className="mt-4 space-y-2 text-sm text-gray-600">
           <li>
             <a href="#programs" className="hover:text-[#6A1B9A]">Habilitation & Rehab</a>
@@ -46,7 +46,7 @@ export default function FooterLinks() {
 
       {/* Quick Links */}
       <div>
-        <h4 className="font-semibold text-base text-gray-900">Quick Links</h4>
+        <h4 className="font-bold text-base text-gray-900">Quick Links</h4>
         <ul className="mt-4 space-y-2 text-sm text-gray-600">
           <li><a href="#about" className="hover:text-[#6A1B9A]">About Us</a></li>
           <li><a href="/program" className="hover:text-[#6A1B9A]">CSR Partnerships</a></li>
@@ -61,8 +61,8 @@ export default function FooterLinks() {
 
       {/* Contact */}
       <div>
-        <h4 className="font-semibold text-base text-gray-900">Contact</h4>
-        <ul className="mt-4 space-y-2 text-lg text-gray-600">
+        <h4 className="font-bold text-base text-gray-900">Contact</h4>
+        <ul className="mt-4 space-y-3 text-sm leading-relaxed text-gray-600">
           <li>Chennareddy Palli, Mamadugu, Gangavaram, Chittoor (dist), Andhra Pradesh, India</li>
           <li>
             <a href="mailto:navswagathabilityfundation@gmail.com" className="break-all hover:text-[#6A1B9A]">
@@ -77,7 +77,7 @@ export default function FooterLinks() {
           <li className="pt-2">
             <button
               onClick={handleOpenModal}
-              className="inline-flex items-center gap-2 rounded-xl px-4 py-2 border border-[#6A1B9A]/30 text-[#6A1B9A] hover:bg-[#6A1B9A]/10 transition cursor-pointer"
+              className="outline-button !min-h-0 !px-4 !py-2"
             >
               Donate Now
             </button>
@@ -87,11 +87,11 @@ export default function FooterLinks() {
 
       {/* --- DONATION AMOUNT MODAL --- */}
       {isModalOpen && (
-        <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-[9999] p-4 backdrop-blur-sm">
-          <div className="bg-white rounded-2xl p-8 w-full max-w-sm shadow-2xl animate-in fade-in zoom-in duration-200">
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">Donate</h3>
+        <div className="modal-backdrop fixed inset-0 bg-[#160a1d]/70 flex items-center justify-center z-[9999] p-4 backdrop-blur-sm">
+          <div className="modal-panel bg-white rounded-3xl p-7 sm:p-8 w-full max-w-sm shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="footer-donation-title">
+            <h3 id="footer-donation-title" className="text-2xl font-bold text-gray-900 mb-2">Donate</h3>
             <p className="text-gray-500 text-sm mb-6">Enter the amount you would like to contribute.</p>
-            
+
             <div className="relative mb-6">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 font-semibold text-lg">₹</span>
               <input
@@ -100,20 +100,23 @@ export default function FooterLinks() {
                 placeholder="0.00"
                 value={donateAmount}
                 onChange={(e) => setDonateAmount(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#6A1B9A]/20 focus:border-[#6A1B9A] text-xl font-medium"
+                min="1"
+                inputMode="decimal"
+                aria-label="Donation amount in rupees"
+                className="form-control pl-10 text-xl font-medium"
               />
             </div>
 
             <div className="flex gap-3">
-              <button 
+              <button
                 onClick={() => setIsModalOpen(false)}
-                className="flex-1 py-3 text-gray-600 font-semibold hover:bg-gray-100 rounded-xl transition"
+                className="outline-button flex-1"
               >
                 Cancel
               </button>
-              <button 
+              <button
                 onClick={handleFinalPayment}
-                className="flex-1 py-3 bg-[#6A1B9A] text-white font-semibold rounded-xl shadow-lg shadow-[#6A1B9A]/30 hover:bg-[#4A148C] transition active:scale-95"
+                className="brand-button flex-1"
               >
                 Continue
               </button>

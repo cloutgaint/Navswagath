@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 export default function HeroBanner() {
   return (
     <section
-      className="relative min-h-[100vh] flex items-center justify-center text-white overflow-hidden"
+      className="relative min-h-[720px] h-[92svh] max-h-[920px] flex items-center justify-center text-white overflow-hidden"
       style={{
         backgroundImage: "url('/bg-2.webp')",
         backgroundSize: "cover",
@@ -29,7 +29,7 @@ export default function HeroBanner() {
       />
 
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-6 text-center pt-24">
+      <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 text-center pt-24">
 
         {/* Tag pill */}
         <motion.div
@@ -47,7 +47,7 @@ export default function HeroBanner() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-5xl sm:text-6xl lg:text-8xl font-black leading-[1.05] tracking-tight"
+          className="text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.05] tracking-tight"
         >
           About{" "}
           <span className="relative inline-block">
@@ -79,7 +79,7 @@ export default function HeroBanner() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-14 flex flex-wrap justify-center gap-6"
+          className="mt-12 grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-3 sm:gap-5"
         >
           {[
             { value: "2025", label: "Established" },
@@ -89,7 +89,7 @@ export default function HeroBanner() {
           ].map((stat, i) => (
             <div
               key={i}
-              className="flex flex-col items-center bg-white/10 border border-white/15 backdrop-blur-sm rounded-2xl px-8 py-5 min-w-[110px]"
+              className="flex flex-col items-center bg-white/10 border border-white/15 backdrop-blur-md rounded-2xl px-5 sm:px-8 py-4 sm:py-5 min-w-[110px] transition hover:bg-white/15 hover:-translate-y-1"
             >
               <span className="text-3xl font-black text-white">{stat.value}</span>
               <span className="text-m text-white mt-1">{stat.label}</span>

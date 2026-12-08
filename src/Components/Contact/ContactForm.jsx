@@ -19,7 +19,8 @@ export default function ContactForm() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSend = () => {
+  const handleSend = (event) => {
+    event?.preventDefault();
     if (!formData.name || !formData.email || !formData.message) {
       alert("Please fill all required fields");
       return;
@@ -47,11 +48,11 @@ ${formData.name}`
   };
 
   return (
-    <section className="bg-gradient-to-b from-purple-50 to-white py-16 px-4 sm:px-6 md:px-12">
-      
+    <section className="bg-gradient-to-b from-[#faf6fc] to-white pt-32 pb-20 px-4 sm:px-6 md:px-12">
+
       {/* Heading */}
       <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold text-gray-800">Get In Touch</h2>
+        <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900">Get In Touch</h1>
         <p className="mt-3 text-gray-600 max-w-2xl mx-auto">
           Let's collaborate to create impactful outcomes. Fill out the form below or reach
           out directly.
@@ -59,11 +60,11 @@ ${formData.name}`
       </div>
 
       {/* Container */}
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 rounded-3xl shadow-lg overflow-hidden">
-        
+      <div className="max-w-6xl mx-auto grid md:grid-cols-[0.85fr_1.15fr] rounded-3xl border border-purple-100 shadow-lg overflow-hidden bg-white">
+
         {/* LEFT SIDE */}
         <div
-          className="relative text-white p-5 sm:p-8 md:p-10 flex flex-col justify-center bg-cover bg-center"
+          className="relative text-white p-7 sm:p-9 md:p-10 flex flex-col justify-center bg-cover bg-center min-h-[340px]"
           style={{ backgroundImage: `url(${leftBg})` }}
         >
           <div className="absolute inset-0 bg-[#6A1B9A]/80"></div>
@@ -76,15 +77,15 @@ ${formData.name}`
 
             <ul className="space-y-4 text-sm">
               <li className="flex items-center gap-3">
-                <Phone size={18} />
-                <span>+91 7204967830</span>
+                <Phone size={18} aria-hidden="true" className="shrink-0" />
+                <a href="tel:+917204967830" className="hover:text-green-200 transition">+91 7204967830</a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail size={18} />
-                <span>navswagathabilityfundation@gmail.com</span>
+                <Mail size={18} aria-hidden="true" className="shrink-0" />
+                <a href="mailto:navswagathabilityfundation@gmail.com" className="break-all text-xs sm:text-sm hover:text-green-200 transition">navswagathabilityfundation@gmail.com</a>
               </li>
               <li className="flex items-center gap-3">
-                <MapPin size={28} />
+                <MapPin size={28} aria-hidden="true" className="shrink-0" />
                 <span>
                   Chennareddy Palli, Mamadugu, Gangavaram, Chittoor (dist), Andhra Pradesh, India
                 </span>
@@ -95,81 +96,90 @@ ${formData.name}`
 
         {/* RIGHT SIDE */}
         <div
-          className="relative p-5 sm:p-8 md:p-10 bg-cover bg-center"
+          className="relative p-7 sm:p-9 md:p-10 bg-cover bg-center"
           style={{ backgroundImage: `url(${rightBg})` }}
         >
           <div className="absolute inset-0 bg-white/90"></div>
 
-          <div className="relative z-10 space-y-5">
-            
+          <form className="relative z-10 space-y-5" onSubmit={handleSend}>
+
             <div className="grid md:grid-cols-2 gap-4">
               <div>
-                <label className="block text-m text-black mb-1">
+                <label htmlFor="contact-name" className="block text-sm font-semibold text-gray-800 mb-2">
                   Your Name
                 </label>
                 <input
                   type="text"
+                  id="contact-name"
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
                   placeholder="John Doe"
-                  className="w-full border-b border-gray-300 focus:border-[#6A1B9A] outline-none py-2 bg-transparent"
+                  autoComplete="name"
+                  required
+                  className="form-control"
                 />
               </div>
 
               <div>
-                <label className="block text-m text-black mb-1">
+                <label htmlFor="contact-email" className="block text-sm font-semibold text-gray-800 mb-2">
                   Your Email
                 </label>
                 <input
                   type="email"
+                  id="contact-email"
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="your@example.com"
-                  className="w-full border-b border-gray-300 focus:border-[#6A1B9A] outline-none py-2 bg-transparent"
+                  autoComplete="email"
+                  required
+                  className="form-control"
                 />
               </div>
             </div>
 
             <div>
-              <label className="block text-m text-black mb-1">
+              <label htmlFor="contact-subject" className="block text-sm font-semibold text-gray-800 mb-2">
                 Subject
               </label>
               <input
                 type="text"
+                id="contact-subject"
                 name="subject"
                 value={formData.subject}
                 onChange={handleChange}
                 placeholder="I want to collaborate"
-                className="w-full border-b border-gray-300 focus:border-[#6A1B9A] outline-none py-2 bg-transparent"
+                className="form-control"
               />
             </div>
 
             <div>
-              <label className="block text-m text-black mb-1">
+              <label htmlFor="contact-message" className="block text-sm font-semibold text-gray-800 mb-2">
                 Message
               </label>
               <textarea
                 name="message"
+                id="contact-message"
                 value={formData.message}
                 onChange={handleChange}
                 placeholder="Write your message here..."
-                rows={3}
-                className="w-full border-b border-gray-300 focus:border-[#6A1B9A] outline-none py-2 resize-none bg-transparent"
+                rows={4}
+                required
+                className="form-control resize-y"
               />
             </div>
 
             <motion.button
-              onClick={handleSend}
+              type="submit"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="mt-4 bg-[#6A1B9A] text-white px-6 py-2 rounded-md font-medium hover:bg-[#8E24AA] transition"
+              className="brand-button mt-2 w-full sm:w-auto"
             >
               Send Message
             </motion.button>
 
-          </div>
+          </form>
         </div>
       </div>
     </section>

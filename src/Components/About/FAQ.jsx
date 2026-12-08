@@ -29,8 +29,8 @@ export default function FAQ() {
   const [activeIndex, setActiveIndex] = useState(null);
 
   return (
-    <section className="py-20 bg-gray-50">
-      <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-10 items-start">
+    <section className="py-24 bg-gray-50">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 items-start">
 
         {/* Left */}
         <motion.div
@@ -62,7 +62,7 @@ export default function FAQ() {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="bg-white rounded-2xl p-8 shadow-xl border border-gray-200"
+          className="bg-violet-50 rounded-3xl p-6 sm:p-8 shadow-lg border border-violet-100"
         >
           <h3 className="text-2xl font-semibold text-gray-800 mb-6">
             Frequently Asked Questions
@@ -73,7 +73,8 @@ export default function FAQ() {
               <div key={index} className="border-b border-gray-200 pb-3">
                 <button
                   onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-                  className="w-full flex justify-between items-center text-left"
+                  className="w-full flex justify-between items-center gap-4 rounded-lg py-2 text-left"
+                  aria-expanded={activeIndex === index}
                 >
                   <span className="text-gray-800 font-medium text-base">{faq.question}</span>
                   <ChevronDown
@@ -106,7 +107,7 @@ export default function FAQ() {
             <motion.button
               whileHover={{ scale: 1.07 }}
               whileTap={{ scale: 0.96 }}
-              className="bg-green-500 hover:bg-green-600 text-white font-medium px-5 py-2 rounded-lg shadow transition"
+              className="accent-button !min-h-0 !px-5 !py-2.5"
             >
               Get Started
             </motion.button>

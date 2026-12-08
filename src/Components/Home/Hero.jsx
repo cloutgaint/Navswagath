@@ -77,11 +77,11 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-gray-200"
+      className="relative overflow-hidden border-b border-gray-200 bg-gray-50"
     >
       <div
         ref={sliderRef}
-        className="keen-slider w-full h-[90vh] min-h-[560px] max-h-[900px] sm:min-h-[650px]"
+        className="keen-slider w-full h-[88svh] min-h-[600px] max-h-[860px] sm:min-h-[650px]"
       >
         {slides.map((s) => (
           <div key={s.id} className="keen-slider__slide relative">
@@ -100,36 +100,36 @@ export default function Hero() {
               <div
                 className={`absolute inset-0 ${s.gradient} opacity-30 mix-blend-overlay`}
               />
-              <div className="absolute inset-0 bg-white/40 md:bg-white/30" />
+              <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/65 to-white/20 md:from-white/85 md:via-white/45 md:to-transparent" />
             </div>
 
             {/* Content */}
             <div className="h-full flex items-center">
-              <div className="w-full max-w-screen-2xl mx-auto grid lg:grid-cols-2 items-center gap-10 px-5 sm:px-6 lg:px-8">
-                <div className="py-8 pt-24 sm:py-10">
-                  <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] tracking-tight break-words">
+              <div className="w-full max-w-screen-xl mx-auto grid lg:grid-cols-2 items-center gap-10 px-5 sm:px-8 lg:px-10">
+                <div className="py-10 pt-28 sm:py-12">
+                  <h1 className="text-[2.65rem] sm:text-6xl lg:text-7xl font-extrabold leading-[1.06] tracking-[-0.045em] break-words text-gray-950">
                     {s.title}
                   </h1>
-                  <p className="mt-4 text-base sm:text-xl text-gray-900 max-w-2xl">
+                  <p className="mt-6 text-base sm:text-xl leading-relaxed text-gray-700 max-w-2xl">
                     {s.body}
                   </p>
 
                   <div className="mt-6 flex flex-wrap gap-3">
                     <a
                       href="/contact"
-                      className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-white bg-[#6A1B9A] shadow hover:brightness-95 transition"
+                      className="brand-button"
                     >
                       Support Us <ArrowRight className="w-4 h-4" />
                     </a>
                     <a
                       href="/about"
-                      className="inline-flex items-center gap-2 rounded-xl px-5 py-3 bg-transparent text-[#6A1B9A] border border-[#6A1B9A]/40 hover:bg-[#6A1B9A] hover:text-white transition-all duration-300"
+                      className="outline-button"
                     >
                       About Us
                     </a>
                   </div>
 
-                  <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm sm:text-base font-bold text-[#6a1b9a]">
+                  <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-semibold text-[#541378]">
                     <span className="inline-flex items-center gap-2">
                       <Shield className="w-6 h-6 text-green-600 " />
                       Registered Nov 2025
@@ -137,7 +137,7 @@ export default function Hero() {
                     <span className="inline-flex items-center gap-2">
                       <Users className="w-6 h-6 text-green-600" />
                       Community-first
-                    </span> 
+                    </span>
                     <span className="inline-flex items-center gap-2">
                       <Globe2 className="w-6 h-6 text-green-600" />
                       Andhra Pradesh, India
@@ -147,7 +147,7 @@ export default function Hero() {
 
                 {/* Right info card */}
                 <div className="hidden lg:block">
-                  <div className="rounded-3xl bg-white/50 backdrop-blur border border-gray-200 p-6 shadow-lg">
+                  <div className="rounded-3xl bg-white/75 backdrop-blur-xl border border-white/80 p-7 shadow-lg">
                     <p className="text-lg font-semibold text-[#6A1B9A]">
                       Our Focus Areas
                     </p>

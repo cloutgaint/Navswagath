@@ -1,5 +1,5 @@
 import React from "react";
-import Navbar from "../Components/Home/Navbar"; 
+import Navbar from "../Components/Home/Navbar";
 import Footer from "../Components/Footer/Footer";
 
 // ✅ Import new sections
@@ -10,9 +10,9 @@ import ProgramsCTA from "../Components/Programs/ProgramsCTA";
 
 export default function Program() {
   return (
-    <div className="font-sans text-gray-800 overflow-x-hidden">
-      
-      <Navbar /> 
+    <div className="site-page font-sans overflow-x-hidden">
+
+      <Navbar />
 
       {/* ✅ New Programs Page Structure */}
       <ProgramsHero />

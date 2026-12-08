@@ -45,7 +45,7 @@ export default function Programs() {
   return (
     <>
       {/* 🔥 HERO SECTION */}
-      <section className="relative min-h-[420px] sm:min-h-[480px] flex items-center justify-center text-center overflow-hidden px-4 py-24">
+      <section className="relative min-h-[420px] sm:min-h-[480px] flex items-center justify-center text-center overflow-hidden px-5 py-24">
         {/* Background Gradient */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#6A1B9A] to-[#8E24AA]" />
 
@@ -54,9 +54,9 @@ export default function Programs() {
 
         {/* Content */}
         <div className="relative z-10 px-6 mt-10">
-          <h1 className="text-4xl md:text-6xl font-bold text-white">
+          <h2 className="text-4xl md:text-6xl font-extrabold text-white">
             Empowering Lives Through Action
-          </h1>
+          </h2>
           <p className="mt-4 text-lg md:text-xl text-purple-100 max-w-2xl mx-auto">
             We create meaningful programs that support education, welfare, and
             inclusive growth for communities.
@@ -64,7 +64,7 @@ export default function Programs() {
 
           <a
             href="#programs"
-            className="inline-block mt-6 bg-white text-[#6A1B9A] px-6 py-3 rounded-xl font-semibold shadow hover:scale-105 hover:bg-purple-100 transition"
+            className="outline-button mt-7 !bg-white !border-white"
           >
             Explore Programs ↓
           </a>
@@ -73,8 +73,8 @@ export default function Programs() {
 
       {/* 🔥 PROGRAMS SECTION */}
       <section id="programs" className="py-20 bg-gradient-to-b from-white to-gray-50 text-gray-900">
-        <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+        <div className="max-w-screen-xl mx-auto px-5 sm:px-8 lg:px-10">
+
           {/* Heading */}
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-center text-[#4A148C]">
             Our Programs
@@ -85,12 +85,11 @@ export default function Programs() {
           </p>
 
           {/* Cards */}
-          <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-            {programs.map((c, i) => (
+          <div className="colorful-card-grid mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {programs.map((c) => (
               <div
                 key={c.t}
-                className="group relative rounded-3xl p-8 bg-white border border-gray-200 
-                shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+                className="polished-card group relative rounded-3xl p-7 sm:p-8"
               >
                 {/* Glow Effect */}
                 <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-[#6A1B9A]/10 to-[#8E24AA]/10 opacity-0 group-hover:opacity-100 transition"></div>
@@ -98,7 +97,7 @@ export default function Programs() {
                 {/* Content */}
                 <div className="relative z-10">
                   {/* Icon */}
-                  <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-[#6A1B9A]/10 text-[#6A1B9A] mb-4">
+                  <div className="color-card-icon w-14 h-14 flex items-center justify-center rounded-xl bg-[#6A1B9A]/10 text-[#6A1B9A] mb-4">
                     {c.icon}
                   </div>
 
