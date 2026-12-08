@@ -25,7 +25,14 @@ const loadRazorpay = () => {
 const readResponse = async (response) => {
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
-    throw new Error(data.error || `Request failed (${response.status}).`);
+    const details = data.diagnostics
+      ? Object.entries(data.diagnostics)
+          .map(([field, value]) => `${field}: ${value}`)
+          .join("; ")
+      : "";
+    throw new Error([data.error || `Request failed (${response.status}).`, details]
+      .filter(Boolean)
+      .join(" "));
   }
   return data;
 };

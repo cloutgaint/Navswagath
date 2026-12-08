@@ -62,7 +62,19 @@ app.post("/create-order", async (request, response) => {
     });
   } catch (error) {
     console.error("Razorpay order creation failed:", error);
-    response.status(502).json({ error: "Razorpay could not create an order. Please try again later." });
+    const razorpayError = error?.error;
+    const diagnostics = Object.fromEntries(
+      ["code", "description", "reason"]
+        .filter((field) => typeof razorpayError?.[field] === "string")
+        .map((field) => [field, razorpayError[field]])
+    );
+
+    response.status(502).json({
+      error: "Razorpay could not create an order.",
+      ...(process.env.NODE_ENV !== "production" && Object.keys(diagnostics).length
+        ? { diagnostics }
+        : {}),
+    });
   }
 });
 

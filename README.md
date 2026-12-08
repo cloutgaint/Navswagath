@@ -21,4 +21,4 @@ If you are developing a production application, we recommend using TypeScript wi
 2. In one terminal, run `npm run server`. The API listens on port 5000 by default.
 3. In another terminal, copy `.env.example` to `.env` and run `npm run dev`.
 
-Use test credentials while testing. For deployment, host the payment API separately, set its `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and `FRONTEND_ORIGINS` environment variables, and set `VITE_API_URL` to the deployed API URL when building the frontend. The frontend and backend must use the same Razorpay key pair.
+Use test credentials while testing. For deployment, host the payment API separately, set its `NODE_ENV=production`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and `FRONTEND_ORIGINS` environment variables, and set `VITE_API_URL` to the deployed API URL when building the frontend. The frontend and backend must use the same Razorpay key pair.
