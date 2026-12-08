@@ -85,14 +85,6 @@ export default function Navbar() {
 
           {/* Buttons */}
           <div className="hidden md:flex gap-3">
-            <a
-              href="https://forms.gle/your-google-form-link"
-              target="_blank"
-              className="bg-orange-400 text-white px-5 py-2 rounded-full font-bold"
-            >
-              Register
-            </a>
-
             <button
               onClick={handleOpenModal}
               className="bg-green-500 text-white px-5 py-2 rounded-full font-bold"
