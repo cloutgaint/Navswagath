@@ -81,7 +81,7 @@ export default function Hero() {
     >
       <div
         ref={sliderRef}
-        className="keen-slider w-full h-[90vh] min-h-[650px] max-h-[900px]"
+        className="keen-slider w-full h-[90vh] min-h-[560px] max-h-[900px] sm:min-h-[650px]"
       >
         {slides.map((s) => (
           <div key={s.id} className="keen-slider__slide relative">
@@ -105,12 +105,12 @@ export default function Hero() {
 
             {/* Content */}
             <div className="h-full flex items-center">
-              <div className="w-full max-w-screen-2xl mx-auto grid lg:grid-cols-2 items-center gap-10 px-4 sm:px-6 lg:px-8">
-                <div className="py-10 pt-24">
-                  <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">
+              <div className="w-full max-w-screen-2xl mx-auto grid lg:grid-cols-2 items-center gap-10 px-5 sm:px-6 lg:px-8">
+                <div className="py-8 pt-24 sm:py-10">
+                  <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] tracking-tight break-words">
                     {s.title}
                   </h1>
-                  <p className="mt-4 text-xl text-white max-w-2xl">
+                  <p className="mt-4 text-base sm:text-xl text-gray-900 max-w-2xl">
                     {s.body}
                   </p>
 
@@ -129,7 +129,8 @@ export default function Hero() {
                     </a>
                   </div>
 
-<div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 text-m font-bold text-[#6a1b9a]">                    <span className="inline-flex items-center gap-2">
+                  <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm sm:text-base font-bold text-[#6a1b9a]">
+                    <span className="inline-flex items-center gap-2">
                       <Shield className="w-6 h-6 text-green-600 " />
                       Registered Nov 2025
                     </span>

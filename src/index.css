@@ -10,3 +10,19 @@ body {
 body::-webkit-scrollbar {
   display: none; /* Chrome/Safari */
 }
+
+html,
+body,
+#root {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}

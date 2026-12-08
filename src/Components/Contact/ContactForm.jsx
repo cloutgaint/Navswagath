@@ -47,7 +47,7 @@ ${formData.name}`
   };
 
   return (
-    <section className="bg-gradient-to-b from-purple-50 to-white py-20 px-6 md:px-12">
+    <section className="bg-gradient-to-b from-purple-50 to-white py-16 px-4 sm:px-6 md:px-12">
       
       {/* Heading */}
       <div className="text-center mb-12">
@@ -63,7 +63,7 @@ ${formData.name}`
         
         {/* LEFT SIDE */}
         <div
-          className="relative text-white p-10 flex flex-col justify-center bg-cover bg-center"
+          className="relative text-white p-5 sm:p-8 md:p-10 flex flex-col justify-center bg-cover bg-center"
           style={{ backgroundImage: `url(${leftBg})` }}
         >
           <div className="absolute inset-0 bg-[#6A1B9A]/80"></div>
@@ -95,7 +95,7 @@ ${formData.name}`
 
         {/* RIGHT SIDE */}
         <div
-          className="relative p-10 bg-cover bg-center"
+          className="relative p-5 sm:p-8 md:p-10 bg-cover bg-center"
           style={{ backgroundImage: `url(${rightBg})` }}
         >
           <div className="absolute inset-0 bg-white/90"></div>

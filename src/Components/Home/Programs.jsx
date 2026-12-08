@@ -45,7 +45,7 @@ export default function Programs() {
   return (
     <>
       {/* 🔥 HERO SECTION */}
-      <section className="relative h-[55vh] flex items-center justify-center text-center overflow-hidden">
+      <section className="relative min-h-[420px] sm:min-h-[480px] flex items-center justify-center text-center overflow-hidden px-4 py-24">
         {/* Background Gradient */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#6A1B9A] to-[#8E24AA]" />
 

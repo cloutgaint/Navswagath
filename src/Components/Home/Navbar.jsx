@@ -67,7 +67,7 @@ export default function Navbar() {
         >
           {/* Logo */}
           <a href="/home">
-            <img src={logo} className="h-10 sm:h-12" />
+            <img src={logo} alt="NavSwagath Ability Foundation" className="h-9 w-auto sm:h-12" />
           </a>
 
           {/* Desktop Nav */}
@@ -101,12 +101,23 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {open && (
-          <div className="absolute top-20 left-4 right-4 bg-white p-6 rounded-xl shadow">
+          <div className="absolute top-20 left-4 right-4 bg-white p-5 rounded-xl shadow-lg border border-gray-100">
             {navLinks.map((item) => (
-              <a key={item.label} href={item.href} className="block py-2">
+              <a
+                key={item.label}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="block py-3 px-2 font-semibold text-gray-700 border-b border-gray-100 last:border-b-0"
+              >
                 {item.label}
               </a>
             ))}
+            <button
+              onClick={handleOpenModal}
+              className="mt-3 w-full bg-green-500 text-white px-5 py-3 rounded-lg font-bold"
+            >
+              Donate Now
+            </button>
           </div>
         )}
       </header>

@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="h-1 w-full bg-gradient-to-r from-[#a6dd41] via-[#27c596] to-[#19fc05]" />
 
       <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid gap-10 md:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-4">
           
           {/* Col 1 */}
           <div>

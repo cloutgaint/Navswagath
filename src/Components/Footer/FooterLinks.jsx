@@ -63,9 +63,9 @@ export default function FooterLinks() {
       <div>
         <h4 className="font-semibold text-base text-gray-900">Contact</h4>
         <ul className="mt-4 space-y-2 text-lg text-gray-600">
-          <li>Chennareddy Palli, Mamadugu, Gangavaram,chittor(dist), Andhra Pradesh, India</li>
+          <li>Chennareddy Palli, Mamadugu, Gangavaram, Chittoor (dist), Andhra Pradesh, India</li>
           <li>
-            <a href="mailto:info@navswagath.org" className="hover:text-[#6A1B9A]">
+            <a href="mailto:navswagathabilityfundation@gmail.com" className="break-all hover:text-[#6A1B9A]">
               navswagathabilityfundation@gmail.com
             </a>
           </li>
